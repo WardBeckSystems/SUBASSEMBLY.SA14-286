@@ -8,7 +8,7 @@ Ward-Beck Systems sub-assembly SA14-286. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-286 - SA14-286`
+- [14-286 - SA14-286](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-286%20-%20SA14-286/)
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
